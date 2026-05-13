@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=amr-eleisawie&label=Profile%20views&color=7c3aed&style=flat" alt="profile views" />
-  <img src="https://img.shields.io/badge/Freelance-3%20Years-10b981?style=flat" />
+  <img src="https://img.shields.io/badge/Freelance-2%20Years-10b981?style=flat" />
   <img src="https://img.shields.io/badge/Open%20To-Remote%20Opportunities-f59e0b?style=flat" />
 </p>
 
@@ -16,7 +16,7 @@
 
 ---
 
-An AI Engineering student with **3 years of hands-on freelance experience** in LLM training, prompt engineering, AI output evaluation, and ML systems development.
+An AI Engineering student with **2 years of hands-on freelance experience** in LLM training, prompt engineering, AI output evaluation, and ML systems development.
 
 - 🧠 Built **production-quality RAG pipelines** using LangChain, FAISS, and local LLMs
 - 🏋️ Contributed to **RLHF training pipelines** at Outlier.ai — writing prompts, rating outputs, correcting model failures
